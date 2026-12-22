@@ -1,8 +1,10 @@
-![3D model of the body on the cross: bones and nerves on one side, muscles on the other](docs/geral.jpg)
+[![3D model of the body on the cross: bones and nerves on one side, muscles on the other](docs/geral.jpg)](https://fabinthekid-coder.github.io/crucificacao-3d/)
 
 # Anatomy of the crucifixion in 3D
 
 An interactive anatomical model that turns a scientific article into geometry and checks its claims by measurement. The interface is in Portuguese.
+
+**[Open the model in your browser](https://fabinthekid-coder.github.io/crucificacao-3d/)**, on desktop or mobile, with nothing to install.
 
 [Português](README.md)
 
