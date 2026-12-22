@@ -1,0 +1,4 @@
+node_modules/
+pipeline/trabalho/
+__pycache__/
+.DS_Store

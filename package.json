@@ -1,0 +1,15 @@
+{
+  "name": "crucificacao-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modelo anatômico 3D interativo da crucificação, baseado em Santos, Fernandez e Silva (2025)",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes http-server@14 . -p 8080 -c-1",
+    "test": "node --test testes/cinematica.test.js",
+    "test:navegador": "node testes/navegador.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}
