@@ -1,12 +1,12 @@
-[![Modelo 3D do corpo na cruz: ossos e nervos de um lado, musculatura do outro](docs/geral.jpg)](https://fabinthekid-coder.github.io/crucificacao-3d/)
+[![Modelo 3D do corpo na cruz: ossos e nervos de um lado, musculatura do outro](docs/geral.jpg)](https://fabiocfilho.github.io/crucificacao-3d/)
 
 # Anatomia da crucificação em 3D
 
 Um modelo anatômico interativo que transforma um artigo científico em geometria e confere, por medição, o que ele afirma.
 
-**[Abrir o modelo no navegador](https://fabinthekid-coder.github.io/crucificacao-3d/)**, no computador ou no celular, sem instalar nada.
+**[Abrir o modelo no navegador](https://fabiocfilho.github.io/crucificacao-3d/)**, no computador ou no celular, sem instalar nada.
 
-[![Validação](https://github.com/fabinthekid-coder/crucificacao-3d/actions/workflows/validar.yml/badge.svg)](https://github.com/fabinthekid-coder/crucificacao-3d/actions/workflows/validar.yml)
+[![Validação](https://github.com/FabioCFilho/crucificacao-3d/actions/workflows/validar.yml/badge.svg)](https://github.com/FabioCFilho/crucificacao-3d/actions/workflows/validar.yml)
 
 [Resultados](#o-que-o-modelo-mostrou) · [Como rodar](#como-rodar) · [Como funciona](#como-funciona) · [Testes](#testes) · [Limites](#limites) · [English](README.en.md)
 
@@ -38,10 +38,10 @@ O último valor é um cálculo deste projeto, `T = m(1 − f) ÷ (2 sen α)`, e 
 
 ## Como rodar
 
-Para usar, basta [abrir a página](https://fabinthekid-coder.github.io/crucificacao-3d/). Para rodar uma cópia local, o site é estático e não precisa de compilação.
+Para usar, basta [abrir a página](https://fabiocfilho.github.io/crucificacao-3d/). Para rodar uma cópia local, o site é estático e não precisa de compilação.
 
 ```bash
-git clone https://github.com/fabinthekid-coder/crucificacao-3d.git
+git clone https://github.com/FabioCFilho/crucificacao-3d.git
 ```
 
 ```bash
